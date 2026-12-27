@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="San.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Calculator</h1>
+        <div class="input">
+            <p class="p1" id="input"></p>
+            <p class="p2" id="result"></p>
+        </div>
+        <div class="button1" >
+            <button onclick="pressButton('7')" >7</button>
+            <button onclick="pressButton('8')">8</button>
+            <button onclick="pressButton('9')">9</button>
+            <button onclick="pressButton('/')">/</button>
+        </div>
+        <div class="button2">
+            <button onclick="pressButton('4')">4</button>
+            <button onclick="pressButton('5')">5</button>
+            <button onclick="pressButton('6')">6</button>
+            <button onclick="pressButton('*')">*</button>
+        </div>    
+            <div class="button3">
+            <button onclick="pressButton('1')">1</button>
+            <button onclick="pressButton('2')">2</button>
+            <button onclick="pressButton('3')">3</button>
+            <button onclick="pressButton('-')">-</button>
+        </div>
+        <div class="button4">
+            <button onclick="clearDisplay()">C</button>
+            <button onclick="pressButton('0')">0</button>
+            <button onclick="calculate('=')">=</button>
+            <button onclick="pressButton('+')">+</button>
+        </div>       
+    
+    </div>
+    <script src="San.js"></script>
+</body>
+</html>
